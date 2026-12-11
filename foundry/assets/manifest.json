@@ -1,0 +1,24 @@
+{
+  "blender": "4.0.2",
+  "renderer": "Cycles CPU",
+  "vertices": 2048,
+  "quads": 2048,
+  "morphs": [
+    "compress",
+    "shear"
+  ],
+  "files": {
+    "monolith.png": {
+      "bytes": 492634,
+      "sha256": "a5acf6c2e90fdfbc05245def3bf2a76a366ed15ad602a7be0954402511f2e66e"
+    },
+    "monolith.glb": {
+      "bytes": 174068,
+      "sha256": "55773e9ef691e041a5a2fbc2a220945555c5684cae41d92f0145a2f1748d2331"
+    },
+    "matcap.png": {
+      "bytes": 315433,
+      "sha256": "bbb6b67f2a56836c362205d10c3174a7b27c0bedded90d91ba413c5b2d842bab"
+    }
+  }
+}
