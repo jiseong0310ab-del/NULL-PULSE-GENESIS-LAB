@@ -17,8 +17,9 @@ jobs:
       - name: Install Blender
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y blender
+          sudo apt-get install -y blender python3-numpy
           blender --version
+          blender -b --python-exit-code 1 --python-expr 'import numpy; print(numpy.__version__)'
       - name: Produce actual Blender assets
         run: blender -b --python-exit-code 1 --python foundry/build.py
       - name: Check binary outputs and morph targets
@@ -36,6 +37,7 @@ jobs:
           print((p/'manifest.json').read_text())
           PY
       - name: Upload evidence
+        if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: genesis-006-blender-assets
