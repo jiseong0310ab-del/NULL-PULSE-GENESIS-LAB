@@ -7,7 +7,7 @@ OUT.mkdir(exist_ok=True)
 def reset():
     bpy.ops.object.select_all(action='SELECT'); bpy.ops.object.delete(use_global=False)
     s=bpy.context.scene; s.render.engine='CYCLES'; s.cycles.device='CPU'
-    s.cycles.samples=24; s.cycles.use_denoising=True
+    s.cycles.samples=96; s.cycles.use_denoising=False; s.cycles.adaptive_threshold=.025
     s.render.image_settings.file_format='PNG'; s.render.image_settings.color_mode='RGBA'
     s.render.resolution_percentage=100
     s.world=bpy.data.worlds.new('Black studio'); s.world.use_nodes=True
